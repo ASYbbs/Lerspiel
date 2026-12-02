@@ -1,0 +1,13 @@
+@import 'tailwindcss';
+
+@theme {
+    --color-paper: #FAFAFA;
+    --color-black: #050505;
+    --color-teal: #155957;
+    --color-blue: #1A3D99;
+    --color-brown: #664C17;
+
+    --font-avenir: "avenir-next-lt-pro", sans-serif;
+    --font-avenir-condensed: "avenir-next-lt-pro-condensed", sans-serif;
+    --font-proxima-nova: "proxima-nova", sans-serif;
+}
